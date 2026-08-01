@@ -216,9 +216,9 @@ export const products: ProductDetail[] = [
   {
     id: 'louvre-gate',
     slug: 'louvre-gate',
-    name: 'Aluminium Louvre Gate',
+    name: 'Aluminium Horizontal Slat Pedestrian Gate',
     subHeading:
-      'Low-maintenance, powder-coated aluminium gate for privacy and a clean modern look.',
+      'Low-maintenance, powder-coated aluminium horizontal slat pedestrian gate for a clean modern look.',
     price: 449.0,
     category: 'gate' as 'fence' | 'gate' | undefined,
     priceLabel: 'VAT Included',
@@ -233,7 +233,7 @@ export const products: ProductDetail[] = [
     },
     whatsIncluded: [
       '1 x aluminium gate frame',
-      '20 x louvre panels (slats)',
+      '20 x horizontal slat panels',
       'Fixings / caps',
     ],
   },
@@ -241,9 +241,9 @@ export const products: ProductDetail[] = [
   {
     id: 'pedestrian-gate',
     slug: 'pedestrian-gate',
-    name: 'Aluminium Horizontal Slat Pedestrian Gate',
+    name: 'Aluminium Louvre Gate',
     subHeading:
-      'Low-maintenance, powder-coated aluminium horizontal slat pedestrian gate for a clean modern look.',
+      'Low-maintenance, powder-coated aluminium gate for privacy and a clean modern look.',
     price: 449.0,
     category: 'gate' as 'fence' | 'gate' | undefined,
     priceLabel: 'VAT Included',
@@ -258,7 +258,7 @@ export const products: ProductDetail[] = [
     },
     whatsIncluded: [
       '1 x aluminium gate frame',
-      '20 x horizontal slat panels',
+      '20 x louvre panels (slats)',
       'Fixings / caps',
     ],
   },
