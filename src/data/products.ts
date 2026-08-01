@@ -68,7 +68,7 @@ export const productColors: Record<string, ProductColor[]> = {
     },
   ],
 
-  // Aluminium Louvre Gate uses the pedestrian-style images.
+  // Legacy louvre-gate slug displays the horizontal-slat pedestrian gate images.
   'louvre-gate': [
     {
       name: 'Anthracite Grey',
@@ -92,7 +92,7 @@ export const productColors: Record<string, ProductColor[]> = {
     },
   ],
 
-  // Horizontal Slat Pedestrian Gate uses the gate-style images.
+  // Legacy pedestrian-gate slug displays the louvre gate images.
   'pedestrian-gate': [
     {
       name: 'Anthracite Grey',
