@@ -56,8 +56,8 @@ export default function Header() {
                 VIA FORTIS
               </span>
 
-              <span className="mt-1 whitespace-nowrap font-serif text-[8px] font-medium italic uppercase tracking-[0.16em] text-[#C0C0C0]/70 sm:text-[9px]">
-                DESIGN TO IMPRESS.
+              <span className="font-signature mt-0.5 whitespace-nowrap text-[14px] normal-case tracking-normal text-[#C0C0C0]/80 sm:text-[15px]">
+                Design to Impress.
               </span>
             </div>
           </Link>

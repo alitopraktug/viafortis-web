@@ -369,7 +369,7 @@ export default function ProductDetailPage() {
                   {product.category !== 'gate' && (
                     <>
                       <div>
-                        <span className="font-medium">Post Height (Sunk into Ground):</span> 220cm
+                        <span className="font-medium">Post Height (Sunk into Ground):</span> 240cm
                       </div>
                       <div>
                         <span className="font-medium">Post Height (Solid Floor / Timber Decking):</span> 190cm

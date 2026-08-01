@@ -76,7 +76,7 @@ export default function Hero() {
           <div className="mx-auto mt-8 flex max-w-3xl items-center justify-center gap-5">
             <span className="hidden h-px flex-1 bg-[#051024]/20 sm:block" />
 
-            <p className="font-serif text-2xl font-medium italic text-[#051024] sm:text-3xl">
+            <p className="font-signature text-4xl text-[#051024] sm:text-5xl">
               Design to Impress.
             </p>
 

@@ -1,13 +1,6 @@
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { CheckCircle } from "lucide-react";
-import { Allura } from "next/font/google";
-
-const allura = Allura({
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
 
 const reasons = [
   "Bespoke Craftsmanship",
@@ -32,7 +25,7 @@ export default function AboutPage() {
               </p>
 
               <h1
-                className={`${allura.className} mt-3 text-[32px] leading-none text-[#051024] sm:text-[36px] md:text-[40px]`}
+                className="font-signature mt-3 text-[32px] leading-none text-[#051024] sm:text-[36px] md:text-[40px]"
               >
                 Design to Impress.
               </h1>
@@ -113,7 +106,7 @@ export default function AboutPage() {
                   exceptional craftsmanship and attention to detail.
                 </p>
 
-                <p className="mt-6 font-serif text-xl font-bold sm:text-2xl">
+                <p className="font-signature mt-6 text-4xl leading-none sm:text-5xl">
                   Design to Impress.
                 </p>
               </section>

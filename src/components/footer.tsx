@@ -38,8 +38,8 @@ export default function Footer() {
                   VIA FORTIS
                 </span>
 
-                <span className="mt-1 whitespace-nowrap font-serif text-[9px] font-medium italic uppercase tracking-[0.16em] text-[#C0C0C0]/70">
-                  DESIGN TO IMPRESS.
+                <span className="font-signature mt-0.5 whitespace-nowrap text-base normal-case tracking-normal text-[#C0C0C0]/80">
+                  Design to Impress.
                 </span>
               </div>
             </Link>

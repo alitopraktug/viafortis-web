@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { GoogleTagManager } from '@next/third-parties/google';
-import { Manrope, Playfair_Display, Inter } from 'next/font/google';
+import { Allura, Manrope, Playfair_Display, Inter } from 'next/font/google';
 
 // Suppress TS error for side-effect CSS import without type declarations
 // @ts-ignore
@@ -25,6 +25,13 @@ const inter = Inter({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700'],
   variable: '--font-inter',
+  display: 'swap',
+});
+
+const allura = Allura({
+  subsets: ['latin'],
+  weight: '400',
+  variable: '--font-allura',
   display: 'swap',
 });
 
@@ -113,7 +120,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${manrope.variable} ${playfairDisplay.variable} ${inter.variable}`}
+      className={`${manrope.variable} ${playfairDisplay.variable} ${inter.variable} ${allura.variable}`}
     >
       <body className="antialiased font-sans">
         <GoogleTagManager gtmId="GTM-KN5F658R" />
