@@ -39,6 +39,13 @@ export default function ContactForm() {
       }
 
       form.reset();
+
+      // Google Tag Manager Event
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "contact_form_submit",
+      });
+
       setIsSuccess(true);
       setStatusMessage(
         "Thank you. Your enquiry has been sent successfully."
