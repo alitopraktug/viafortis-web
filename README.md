@@ -1,42 +1,30 @@
-# ViaFortis Website
+# ViaFortis
 
-Production website developed for a UK-based carpentry and aluminium fencing company.
+Production website for a UK carpentry and aluminium fencing company.
 
-## 🌐 Live Website
+**Live:** https://www.viafortis.co.uk
 
-https://www.viafortis.co.uk
+## What it does
 
-## Overview
+- Product catalogue with detail pages, cart and checkout
+- Card payments with Stripe, and checkout contact details sent by e-mail
+- Services, project gallery, FAQ and contact form
+- Policy pages for privacy, terms, refunds and delivery
+- Sitemap and robots rules for search engines
 
-ViaFortis is a modern business website built for a UK-based company specializing in bespoke carpentry, aluminium fencing, gates, and outdoor solutions.
+## Built with
 
-## Features
+Next.js 16, React 19, TypeScript, Tailwind CSS, Stripe, Nodemailer, Framer Motion, hosted on Vercel
 
-- Responsive Design
-- Product Catalog
-- Shopping Cart
-- Stripe Payment Integration
-- Contact Form
-- SEO Optimized
-- Mobile Friendly
-
-## Tech Stack
-
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- Stripe
-- Framer Motion
-- Vercel
-
-## Installation
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
+Payments and e-mail need Stripe and SMTP credentials in `.env.local`. No credentials are stored in this repository.
+
 ## Author
 
-Ali Toprak Tuğtekin
+Designed and developed by [Ali Toprak Tuğtekin](https://github.com/alitopraktug).
