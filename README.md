@@ -24,7 +24,3 @@ npm run dev
 ```
 
 Payments and e-mail need Stripe and SMTP credentials in `.env.local`. No credentials are stored in this repository.
-
-## Author
-
-Designed and developed by [Ali Toprak Tuğtekin](https://github.com/alitopraktug).
