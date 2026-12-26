@@ -4,6 +4,8 @@ Production website for a UK carpentry and aluminium fencing company.
 
 **Live:** https://www.viafortis.co.uk
 
+[![Home page of the ViaFortis website](docs/home.jpg)](https://www.viafortis.co.uk)
+
 ## What it does
 
 - Product catalogue with detail pages, cart and checkout
